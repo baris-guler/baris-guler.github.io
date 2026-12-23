@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f8f6">
+<title>Futbol Yıldızı · Oyuncu desteği | ATEA Games</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f8f6;color:#0a2532;margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang=tr] [lang=en],html[lang=en] [lang=tr]{display:none}
+a{color:inherit;text-underline-offset:4px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #e47919;outline-offset:4px}
+.wrap{max-width:1060px;width:90%;margin:auto}
+header,footer,.brand,.langs,.actions,summary,footer a{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:16px}
+header{padding:24px 0}
+.brand{gap:10px;font-size:19px;font-weight:750;letter-spacing:-.6px}
+.langs{padding:3px;border:1px solid #d3deda;border-radius:24px;gap:2px}
+.langs[hidden]{display:none}
+.langs button{border:0;border-radius:20px;background:none;color:#304751;font-size:13px;font-weight:700;min-width:45px;min-height:36px}
+.langs button[aria-pressed=true]{background:#102e39;color:white}
+.hero{isolation:isolate;overflow:hidden;background:#092936;color:white;position:relative;border-radius:24px;padding:clamp(32px,5vw,60px)}
+.art{height:100%;position:absolute;right:0;top:0;width:48%;z-index:-1;mask-image:linear-gradient(to right,transparent,#000 27%)}
+.game{display:flex;align-items:center;gap:10px;color:#7defbf;font-size:14px;font-weight:750;letter-spacing:1.7px;margin:0;text-transform:uppercase}
+.game:before{content:"";background:currentColor;transform:skew(-22deg);width:6px;height:14px;box-shadow:9px 0;margin-right:10px}
+h1,h2{margin:0;line-height:1.12;letter-spacing:-.045em}
+h1{font-size:clamp(36px,5.7vw,66px);margin:12px 0 30px;font-weight:780}
+.actions{flex-wrap:wrap;gap:14px 22px}
+.cta{border-radius:12px;padding:14px 19px;font-weight:710;display:inline-flex;align-items:center;gap:10px;background:#81f1be;color:#082a32;text-decoration:none}
+.cta:hover{background:#b2ffda}
+.email{font-size:15px;color:#ecf7f3;user-select:all}
+.faq{margin:42px auto 32px;max-width:940px}
+h2{font-size:clamp(24px,3vw,30px);margin-bottom:16px}
+details{border-bottom:1px solid #d6e0df}
+summary{cursor:pointer;list-style:none;gap:18px;font-weight:650;font-size:18px;line-height:1.4;letter-spacing:-.35px;padding:21px 2px}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;color:#147059;width:24px;height:24px}
+summary:after{content:"+";margin-left:auto;font:400 26px/1 Arial;color:#147059}
+details[open] summary:after{content:"−"}
+summary:hover,details[open] summary,footer a:hover{color:#08654c}
+details p{color:#314c56;margin:-5px 40px 24px 44px;max-width:72ch}
+footer{flex-wrap:wrap;max-width:940px;margin:0 auto;padding:0 0 32px;font-size:14px;color:#415c64}
+footer a{gap:6px;font-weight:600}
+footer svg{width:16px;height:16px}
+@media(max-width:940px){
+.actions{align-items:flex-start;flex-direction:column}
+.art{width:45%}
+}
+@media(max-width:680px){
+header{padding:17px 0}
+.brand{font-size:17px;gap:7px}
+.hero{padding:26px 22px;border-radius:18px}
+h1{font-size:clamp(29px,7.7vw,41px);margin:10px 0 24px}
+.art{height:auto;width:min(55vw,258px);right:-18px;top:auto;bottom:-11px;mask-image:radial-gradient(ellipse 63% 79% at 77% 74%,#000 60%,transparent 100%)}
+.game{font-size:12px}
+.email{font-size:13px}
+.cta{font-size:14px;padding:12px 14px}
+.faq{margin:30px auto 24px}
+h2{margin-bottom:8px}
+summary{font-size:16px;gap:12px;padding:18px 0}
+summary svg{width:21px;height:21px}
+details p{margin:0 8px 20px 33px;font-size:15px}
+footer{font-size:13px}
+}
+@media(max-width:425px){.art{right:-19px;width:51vw;bottom:-3px;mask-image:radial-gradient(ellipse 46% 69% at 78% 69%,#000 60%,transparent 100%)}}
+@media(max-width:365px){.art{display:none}.hero{padding:23px 16px}.wrap{width:92%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">
+<svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#092936"/><path fill="#81f1be" d="M5 26 15 9h6L11 26zm9 0 8-14 9 14h-6l-3-5-2.7 5z"/></svg>
+ATEA Games</div>
+<div class="langs" role="group" aria-label="Dil" hidden>
+<button type="button" data-lang="tr" aria-label="Türkçe" aria-pressed="true">TR</button>
+<button type="button" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+</div>
+</header>
+<main>
+<section class="hero" aria-labelledby="heading">
+<svg class="art" viewBox="0 0 480 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="pitch" x2="1" y2=".4"><stop stop-color="#092936"/><stop offset="1" stop-color="#126957"/></linearGradient>
+<radialGradient id="leather" cx=".34" cy=".21" r=".81"><stop stop-color="white"/><stop offset=".57" stop-color="#e5fff4"/><stop offset="1" stop-color="#77c8ae"/></radialGradient>
+<clipPath id="rim"><circle r="93"/></clipPath>
+</defs>
+<rect width="480" height="300" fill="url(#pitch)"/>
+<g transform="rotate(26 310 150)" fill="none" stroke="#8aefc9">
+<path d="M150 -80V380M290 -80V380M430 -80V380" stroke-width="70" opacity=".055"/>
+<g stroke-width="2" opacity=".35"><circle cx="300" cy="150" r="137"/><path d="M75 150H580M474 -6H400V306H474"/></g>
+</g>
+<path d="M20 253 295 157 78 249l57-31zM104 153l194-49-120 49 31-23z" fill="#6be7b7"/>
+<path d="M109 296 308 190 171 279l5-18zM366 21l92-45-66 50z" fill="#fcd669"/>
+<path d="m42 195 93-28m7 93 66-35m-83-112 49-14m207 138 48-16" stroke="#d9fff0" stroke-width="3"/>
+<g transform="translate(299 144) rotate(-17)">
+<circle cy="12" r="95" fill="#062430" opacity=".45"/>
+<circle r="93" fill="url(#leather)"/>
+<g clip-path="url(#rim)" stroke="#0a2b37" stroke-width="2.5" stroke-linejoin="round">
+<path fill="none" d="M0-36V-67L-49-80M-28-13-62-25-69-69M-62-25-70 19-42 54-18 21M-42 54-1 77 44 53 18 21M44 53 72 17 62-25 28-13M62-25 67-67 0-67M-70 19-95 34M72 17 96 28M-1 77V96"/>
+<path fill="#0a2b37" d="M0-36 30-14 19 22H-19L-30-14ZM0-64-28-76-16-97H20L28-76ZM-61-24-68-55-94-49-99-16-77-6ZM61-24 68-55 94-49 99-16 77-6ZM-41 52-67 44-72 69-44 87-26 76ZM41 52 67 44 72 69 44 87 26 76Z"/>
+</g>
+<path d="M-78 6A80 80 0 0 1 11-81" fill="none" stroke="white" stroke-width="5" opacity=".32"/>
+</g>
+<path fill="#fcd669" d="m171 34 4 13 13 4-13 4-4 13-4-13-13-4 13-4zm247 131 3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
+</svg>
+<p class="game"><span lang="tr">Futbol Yıldızı</span><span lang="en">Football Player</span></p>
+<h1 id="heading"><span lang="tr">Oyuncu desteği</span><span lang="en">Player support</span></h1>
+<div class="actions">
+<a class="cta" href="mailto:info.ateagames@gmail.com?subject=Futbol%20Y%C4%B1ld%C4%B1z%C4%B1%20-%20Destek">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+<span lang="tr">Destek ekibine yaz</span><span lang="en">Email support</span></a>
+<span class="email">info.ateagames@gmail.com</span>
+</div>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions"><span lang="tr">Sık sorulan sorular</span><span lang="en">Frequently asked questions</span></h2>
+<details>
+<summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13l4 4v12H4z M8 4v6h8V4M8 20v-6h9v6"/></svg>
+<span lang="tr">Kariyerim kaydedilemiyor. Ne yapmalıyım?</span><span lang="en">My career won’t save. What can I do?</span></summary>
+<p lang="tr">Oyunu açık tut. Cihazında boş alan olup olmadığını kontrol et. Gerekirse yer açıp oyuna dön ve kaydetmeyi tekrar dene. Kayıtlarını kaybetmemek için oyunu silme veya uygulama verilerini temizleme.</p><p lang="en">Keep the game open and check your device storage. Free up space if needed, then return to the game and try saving again. To protect your saves, avoid uninstalling the game or clearing its data.</p>
+</details>
+<details>
+<summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3ZM10 9l5 3-5 3Z"/></svg>
+<span lang="tr">Ödüllü reklam neden açılmıyor?</span><span lang="en">Why won’t a rewarded ad play?</span></summary>
+<p lang="tr">İnternet bağlantını kontrol et ve birkaç dakika sonra tekrar dene. Bağlantın olsa bile o anda gösterilebilecek bir reklam bulunmayabilir.</p><p lang="en">Check your internet connection and try again in a few minutes. Even with a working connection, an ad may not be available right away.</p>
+</details>
+<details>
+<summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9C2 9 4 1 8 3Q11 4 12 9C22 9 20 1 16 3Q13 4 12 9"/></svg>
+<span lang="tr">Reklamı izledim ama ödülüm gelmedi. Ne yapabilirim?</span><span lang="en">I watched an ad but didn’t get my reward. What should I do?</span></summary>
+<p lang="tr">Bize reklamı hangi ekranda izlediğini, beklediğin ödülü ve yaklaşık tarih ile saati yaz. Varsa kişisel bilgilerini gizlediğin bir ekran görüntüsü ekle.</p><p lang="en">Email us the screen you watched the ad on, the reward you expected, and the approximate date and time. If you have a screenshot, hide personal details before attaching it.</p>
+</details>
+<details>
+<summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM12 7v6m0 3v.2"/></svg>
+<span lang="tr">Oyun donuyor veya kapanıyor. Nasıl bildirebilirim?</span><span lang="en">How do I report a freeze or crash?</span></summary>
+<p lang="tr">Oyundaki “Hata Bildir” seçeneğini kullanabilir veya bize e-posta gönderebilirsin. Cihaz modelini, işletim sistemi ve oyun sürümlerini, sorundan hemen önce ne yaptığını belirt. Şifre veya doğrulama kodu paylaşma.</p><p lang="en">Use the in-game bug report option or email us. Include your device model, operating system version, game version and what you did just before the issue. Keep passwords and verification codes private.</p>
+</details>
+</section>
+</main>
+<footer>
+<a href="https://baris-guler.github.io/football-player-privacy/"><span lang="tr">Gizlilik politikası</span><span lang="en">Privacy policy</span></a>
+<a href="https://play.google.com/store/apps/details?id=com.ateagames.footballplayersim">Google Play<svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</footer>
+</div>
+<script>
+const langs = document.querySelector('.langs');
+const buttons = langs.querySelectorAll('button');
+function setLanguage(lang) {
+  const tr = lang === 'tr';
+  document.documentElement.lang = lang;
+  document.title = tr ? 'Futbol Yıldızı · Oyuncu desteği | ATEA Games' : 'Football Player · Player support | ATEA Games';
+  langs.setAttribute('aria-label', tr ? 'Dil' : 'Language');
+  buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
+  const subject = tr ? 'Futbol Yıldızı - Destek' : 'Football Player - Support';
+  document.querySelector('.cta').href = 'mailto:info.ateagames@gmail.com?subject=' + encodeURIComponent(subject);
+}
+buttons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
+setLanguage(navigator.language.toLowerCase().startsWith('tr') ? 'tr' : 'en');
+langs.hidden = false;
+</script>
+</body>
+</html>
